@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Álcool ou Gasolina?</string>
+    <string name="hint_gasolina">Preço da Gasolina (R$)</string>
+    <string name="hint_alcool">Preço do Álcool (R$)</string>
+    <string name="btn_comparar">Comparar</string>
+    <string name="btn_voltar">Calcular de Novo</string>
+    <string name="resultado_alcool">🌿 Use Álcool!</string>
+    <string name="resultado_gasolina">⛽ Use Gasolina!</string>
+    <string name="resultado_empate">⚖️ Empatou! Escolha qualquer um.</string>
+    <string name="label_gasolina">Gasolina:</string>
+    <string name="label_alcool">Álcool:</string>
+    <string name="label_razao">Razão (Álcool / Gasolina):</string>
+    <string name="erro_campos">Por favor, preencha os dois campos.</string>
+</resources>
